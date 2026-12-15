@@ -1,0 +1,9 @@
+L(1000000)=-530 lambda=1
+L(10000000)=-842 lambda=1
+L(100000000)=-3884 lambda=1
+L(906150256)=0 lambda=1
+first L>0 at n=906150257 L=1 lambda=1
+L(906150257)=1 lambda=1
+L(906180359)=1 lambda=1
+L(906316571)=829 lambda=1
+N=906488079 L(N)=1 first=906150257 maxL=829 at 906316571 minL_after1=-29736 primes_to_sqrt=3255
