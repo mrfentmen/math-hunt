@@ -1,0 +1,2 @@
+tau1..5 mod: 1 998244329 252 998242881 4830
+checked tau(n) nonzero mod 998244353 for n=1..200001, candidates=0
